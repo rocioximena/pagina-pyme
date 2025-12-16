@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electrónica Parreño</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Electrónica Parreño</h1>
+            <p>Venta, reparación y soluciones electrónicas</p>
+            <nav>
+                <a href="#empresa">La Empresa</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#ubicacion">Ubicación</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h2>Más de 20 años de experiencia en electrónica</h2>
+        <p>Atención personalizada y soluciones confiables</p>
+        <button id="btnContacto">Contactanos</button>
+    </section>
+
+    <section id="empresa" class="section">
+        <h2>Sobre Nosotros</h2>
+        <p>
+            <strong>Electrónica Parreño</strong> es una empresa ubicada en San Martín,
+            Provincia de Buenos Aires, dedicada a la venta y reparación de equipos electrónicos.
+            Nos destacamos por la atención directa, el asesoramiento técnico y la calidad en cada trabajo.
+        </p>
+        <img src="foto2.jpg" width="300"> 
+        <img src="foto1.jpg" width="300">
+        <img src="foto3.jpg" width="350">
+    </section>
+
+    <section id="servicios" class="section servicios">
+        <h2>Nuestros Servicios</h2>
+        <ul>
+            <li>🔧 Reparación de equipos electrónicos</li>
+            <li>📺 Service de televisores LED / LCD</li>
+            <li>🔌 Fuentes, placas y componentes</li>
+            <li>🛠️ Diagnóstico técnico especializado</li>
+            <li>🧾 Presupuestos sin cargo</li>
+        </ul>
+    </section>
+
+    <section id="ubicacion" class="section">
+        <h2>Ubicación y Horarios</h2>
+        <p><strong>Dirección:</strong> 1° Junta 5769, B1650 San Martín, Buenos Aires</p>
+        <p><strong>Horarios:</strong></p>
+        <ul>
+            <li>Lunes a Viernes: 9:00 a 18:00</li>
+            <li>Sábados: 9:00 a 13:00</li>
+        </ul>
+    </section>
+
+    <section id="contacto" class="section contacto">
+        <h2>Contacto</h2>
+        <form id="formContacto">
+            <input type="text" placeholder="Nombre" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Mensaje" required></textarea>
+            <button type="submit">Enviar consulta</button>
+        </form>
+        <p id="mensajeForm"></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Electrónica Parreño - San Martín, Buenos Aires</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
